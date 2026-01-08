@@ -1,0 +1,7 @@
+{
+  "name": "Ray Swan Knowledge Graph Simulation",
+  "description": "A high-performance 3D force-directed physics simulation of the Ray Swan portfolio, implementing custom gravitational and orbital mechanics for facets and projects.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
